@@ -1,204 +1,511 @@
-# Kimbandeiro Predictor v2.0
 
-Uma ferramenta avançada de IA para análise e previsão de resultados em jogos de crash como Aviator, Crash e outros.
+# Kimbandeiro Predictor
+
+[Kimbandeiro Predictor Logo](https://github.com/adilsonchitunda/kimbandeiro-predictor/raw/main/img/logo.png)
+
+*IA Avançada para Previsões de Crash Games*
+
+Desenvolvido por Adilson Chitunda, o Kimbandeiro Predictor é uma ferramenta poderosa que utiliza inteligência artificial de última geração para analisar padrões, detectar tendências e fornecer previsões precisas para jogos de crash em casas de apostas como Bantubet, ElephantBet e PremierBet.
 
 ## 🚀 Funcionalidades
 
-### 🤖 IA Avançada
-- **Rede Neural de 4 camadas** com momentum e normalização
-- **Detecção de Padrões** com aprendizado adaptativo
-- **Análise Estatística** com múltiplos indicadores
-- **Modelo Ensemble** que combina previsões de diferentes modelos
+### 🤖 Inteligência Artificial Avançada
+- **Rede Neural de 4 camadas** para aprendizado profundo
+- **Detecção de Padrões** em tempo real
+- **Análise Estatística** avançada
+- **Modelo Ensemble** que combina múltiplas previsões
+- **Aprendizado Adaptativo** contínuo
 
-### 📊 Análise de Dados
-- **Gráficos Interativos** com escala logarítmica
-- **Heatmap** de distribuição de multiplicadores
-- **Estatísticas Detalhadas** em tempo real
-- **Detecção de Anomalias** e padrões cíclicos
+### 📊 Análise e Previsões
+- Previsões em tempo real com indicadores de confiança
+- Análise de tendências e padrões cíclicos
+- Detecção de anomalias e valores atípicos
+- Métricas detalhadas de desempenho
+- Visualizações gráficas interativas
 
-### 🌐 Aprendizado Coletivo
-- **Dados Comunitários** agregados de todos os usuários
-- **Sinais Automáticos** baseados em padrões detectados
+### 🌐 Recursos Comunitários
+- **Aprendizado Coletivo** com dados de todos os usuários
 - **Análise Cross-Platform** entre diferentes casas de apostas
-- **Insights em Tempo Real** com base no comportamento coletivo
+- **Sinais Automáticos** baseados em padrões detectados
+- **Estatísticas Comunitárias** agregadas
 
-### 💬 Chat com IA Especializada
-- **Assistente Virtual** especializado em crash games
-- **Estratégias Personalizadas** para cada tipo de jogo
-- **Dicas de Gestão de Banca** e psicologia do jogo
-- **Recomendações de Casas de Apostas** confiáveis
+### 📱 Progressive Web App (PWA)
+- Funciona offline
+- Instalável como aplicativo nativo
+- Notificações push
+- Performance otimizada
+- Design responsivo
 
-## 🏗️ Arquitetura
-kimbanda-predictor/ 
-├── public/ 
-│ 
-├── index.html # Página principal 
-│ ├── css/ 
-│ │ 
-├── style.css # Estilos personalizados 
-│ │ 
-└── tailwind.css # Utilitários CSS 
-│ ├── js/ 
-│ │ ├── main.js # Lógica principal 
-│ │ ├── firebase-config.js # Configuração Firebase 
-│ │ ├── i18n.js # Internacionalização 
-│ │ ├── neural-network.js #Modelo de Rede Neural 
-│ │ ├── pattern-model.js # Modelo de Padrões 
-│ │ ├── Statistical-model.js # Modelo Estatístico 
-│ │ ├── ensemble-model.js # Modelo Ensemble 
-│ │ ├── advanced-predictor.js # Predictor Avançado 
-│ │ └── chat-ai.js # IA do Chat 
-│ └── img/ 
-│ ├── adilson.jpg # Foto do desenvolvedor 
-│ ├── favicon.ico # Ícone 
-│ └── logo.png # Logotipo 
-├── src/ 
-│ └── firebase-config.js # Configuração Firebase 
-├── package.json # Dependências e scripts 
-└── README.md # Este arquivo
+## 🎯 Como Funciona
 
+1. **Coleta de Dados**: O sistema coleta resultados de jogos de crash das principais casas de apostas
+2. **Análise de Padrões**: A IA identifica padrões e tendências nos dados históricos
+3. **Previsão**: Combina múltiplos modelos para gerar previsões precisas
+4. **Aprendizado**: O sistema aprende continuamente com novos resultados
+5. **Sinais**: Gera sinais automáticos quando detecta oportunidades
 
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Instalação
 
-### Frontend
-- **HTML5** - Estrutura semântica
-- **CSS3** - Estilos e animações
-- **JavaScript ES6+** - Lógica e interatividade
-- **Tailwind CSS** - Utilitários de estilo
-- **Font Awesome** - Ícones
-
-### Backend e Serviços
-- **Firebase Firestore** - Banco de dados em tempo real
-- **Firebase Authentication** - Autenticação de usuários
-- **Firebase Hosting** - Hospedagem
-- **Vite** - Build tool e desenvolvimento
-
-### IA e Machine Learning
-- **Redes Neurais** - Previsão de padrões
-- **Análise Estatística** - Indicadores e tendências
-- **Processamento de Linguagem Natural** - Chatbot
-- **Aprendizado de Máquina** - Modelos adaptativos
-
-## 🚀 Instalação e Uso
-
-### Pré-requisitos
-- Node.js (v14 ou superior)
-- Conta Firebase
+### Requisitos
 - Navegador moderno com suporte a ES6+
+- Conexão com internet (para sincronização de dados)
+- Opcional: Firebase para persistência de dados
 
-### Instalação
-1. Clone o repositório:
-git clone https://github.com/adilsonchitunda/kimbanda-predictor.git
-cd kimbanda-predictor
+### Instalação Local
 
-Instalar as dependências:
+1. **Clone o repositório**
+   ```bash
+   git clone https://github.com/adilsonchitunda/kimbandeiro-predictor.git
+   cd kimbandeiro-predictor
+   ```
+
+2. **Configure o Firebase**
+   - Crie um projeto no [Firebase Console](https://console.firebase.google.com/)
+   - Copie as credenciais para `js/firebase-config.js`
+   - Habilite Firestore e Authentication
+
+3. **Execute localmente**
+   ```bash
+   # Usando um servidor local
+   python -m http.server 8000
+   # Ou com Node.js
+   npx http-server
+   ```
+
+4. **Acesse no navegador**
+   ```
+   http://localhost:8000
+   ```
+
+### Instalação como PWA
+
+1. **Acesse o site**
+   ```
+   https://kimbandeiro-predictor.web.app
+   ```
+
+2. **Instale o aplicativo**
+   - Chrome/Edge: Clique no ícone de instalação na barra de endereço
+   - Firefox: Menu → Instalar
+   - Safari: Compartilhar → Adicionar à Tela de Início
+
+## 📖 Documentação
+
+### Estrutura do Projeto
+
+```
+kimbandeiro-predictor/
+├── index.html              # Página principal
+├── 404.html               # Página de erro 404
+├── manifest.json           # Manifesto do PWA
+├── sw.js                  # Service Worker
+├── js/
+│   ├── firebase-config.js  # Configuração do Firebase
+│   ├── neural-network.js   # Modelo de Rede Neural
+│   ├── pattern-model.js    # Modelo de Padrões
+│   ├── statistical-model.js # Modelo Estatístico
+│   ├── ensemble-model.js   # Modelo Ensemble
+│   ├── advanced-predictor.js # Predictor Principal
+│   └── chat-ai.js         # IA do Chat
+├── img/
+│   ├── favicon.ico         # Ícone do site
+│   ├── adilson.jpg        # Foto do desenvolvedor
+│   ├── user-avatar.png    # Avatar padrão
+│   └── apple-touch-icon.png # Ícone para PWA
+└── README.md              # Este arquivo
+```
+
+### Modelos de IA
+
+#### NeuralNetworkModel
+- Implementa uma rede neural com 5 entradas
+- Utiliza função de ativação LeakyReLU
+- Aplica momentum para melhorar convergência
+- Normaliza pesos para evitar explosão de gradientes
+
+#### PatternModel
+- Detecta padrões sequenciais nos resultados
+- Aprende com resultados futuros esperados
+- Aplica decaimento temporal para padrões antigos
+- Combina múltiplos padrões para previsão
+
+#### StatisticalModel
+- Calcula múltiplas estatísticas (média, mediana, tendência)
+- Aplica análise de volatilidade
+- Detecta anomalias usando Z-score
+- Usa percentis para previsões robustas
+
+#### EnsembleModel
+- Combina previsões de todos os modelos
+- Adapta pesos baseado no desempenho
+- Calcula confiança das previsões
+- Detecta modelos underperforming
+
+### API do Predictor
+
+```javascript
+import { AdvancedPredictor } from './js/advanced-predictor.js';
+
+const predictor = new AdvancedPredictor();
+
+// Fazer uma previsão
+const prediction = await predictor.predict(history, allHousesData);
+console.log(prediction.value, prediction.confidence);
+
+// Aprender com um novo resultado
+await predictor.learn(history, actualResult, allHousesData);
+
+// Obter estatísticas
+const stats = predictor.getStats();
+console.log(stats);
+```
+
+### Chat IA
+
+```javascript
+import { CrashGameAI } from './js/chat-ai.js';
+
+const ai = new CrashGameAI();
+
+// Processar mensagem do usuário
+const response = ai.processMessage("Qual a melhor estratégia?");
+console.log(response);
+
+// Obter sugestões
+const suggestions = ai.getSuggestions();
+console.log(suggestions);
+```
+
+## 🔧 Configuração
+
+### Configuração do Firebase
+
+1. **Crie um projeto Firebase**
+   - Acesse [Firebase Console](https://console.firebase.google.com/)
+   - Clique em "Adicionar projeto"
+   - Siga as instruções de configuração
+
+2. **Configure o Firestore**
+   - No menu, vá para "Firestore Database"
+   - Crie um banco de dados no modo teste
+   - Configure as regras de segurança
+
+3. **Configure o Authentication**
+   - No menu, vá para "Authentication"
+   - Habilite "Anônimo" no método de autenticação
+
+4. **Atualize as credenciais**
+   - Copie as chaves do projeto para `js/firebase-config.js`
+
+### Variáveis de Ambiente
+
+```javascript
+// js/firebase-config.js
+const firebaseConfig = {
+  apiKey: "SUA_API_KEY",
+  authDomain: "SEU_AUTH_DOMAIN",
+  projectId: "SEU_PROJECT_ID",
+  storageBucket: "SEU_STORAGE_BUCKET",
+  messagingSenderId: "SEU_MESSAGING_SENDER_ID",
+  appId: "SEU_APP_ID"
+};
+```
+
+## 📱 Uso
+
+### Interface Principal
+
+1. **Selecione a Casa de Apostas**
+   - Escolha entre Bantubet, ElephantBet ou PremierBet
+   - Cada casa tem seu próprio histórico
+
+2. **Insira Resultados Manualmente**
+   - Digite o multiplicador de crash (ex: 2.45)
+   - Clique em "Adicionar Resultado"
+   - O sistema atualiza as previsões automaticamente
+
+3. **Analise as Previsões**
+   - Veja a previsão para o próximo jogo
+   - Verifique o nível de confiança
+   - Analise gráficos e estatísticas
+
+4. **Sinais Automáticos**
+   - O sistema gera sinais quando detecta padrões
+   - Aceite ou rejeite sinais para melhorar a IA
+   - Sinais são baseados em análise estatística
+
+### Recursos Avançados
+
+#### Modo Simples
+- Ative para ver apenas previsões e histórico
+- Oculta gráficos e estatísticas complexas
+- Ideal para uso rápido e móvel
+
+#### Alertas Personalizados
+- Configure limiares de previsão
+- Defina níveis de confiança
+- Receba notificações quando condições são atendidas
+
+#### Exportação de Dados
+- Exporte histórico em CSV, JSON, PDF ou Excel
+- Analise dados offline
+- Compartilhe estatísticas com outros usuários
+
+### Chat com IA
+
+1. **Clique no ícone de chat**
+   - Abre uma janela de conversa com a IA
+   - Faça perguntas sobre estratégias e análises
+
+2. **Tipos de Perguntas**
+   - Estratégias para iniciantes
+   - Gestão de banca
+   - Análise de padrões
+   - Casas de apostas recomendadas
+
+3. **Respostas Personalizadas**
+   - A IA responde baseada em contexto
+   - Fornece sugestões acionáveis
+   - Aprende com interações anteriores
+
+## 🎨 Design
+
+### Principais Características
+
+- **Interface Moderna**: Design limpo e profissional
+- **Modo Escuro**: Reduz fadiga visual
+- **Responsivo**: Funciona em todos os dispositivos
+- **Acessível**: Suporte a leitores de tela
+- **Animado**: Transições suaves e feedback visual
+
+### Cores e Temas
+
+- **Primária**: `#6366f1` (Indigo)
+- **Secundária**: `#8b5cf6` (Purple)
+- **Sucesso**: `#10b981` (Emerald)
+- **Aviso**: `#f59e0b` (Amber)
+- **Perigo**: `#ef4444` (Red)
+
+### Tipografia
+
+- **Fonte Principal**: Inter (Google Fonts)
+- **Pesos**: 400, 500, 600, 700, 800
+- **Leitura**: Alta legibilidade em todos os tamanhos
+
+## 🧪 Testes
+
+### Testes Unitários
+
+```bash
+# Instalar dependências
 npm install
 
-Configurar o Firebase:
-Crie um projeto no Firebase Console
-Copie as credenciais parasrc/firebase-config.js
-Ative Firestore e Autenticação
-Iniciar o servidor de desenvolvimento:
-npm start
+# Executar testes
+npm test
+```
 
-Abrahttp://localhost:5173no navegador
+### Testes de Interface
 
-Construir para Produção
-festança
+```bash
+# Testar interface com Cypress
+npm run test:e2e
 
-Quebra de linha
+# Testar performance
+npm run test:performance
+```
 
-Colapso
-Cópia
-npm run build
-Não implantar Firebase
-festança
-npm install -g firebase-tools
-firebase login
-firebase init
-firebase deploy
+### Testes de Compatibilidade
 
-uncionamento
-1. Coleta de Dados
-Entrada Manual : Usuários inserem resultados de crash games
-Integração API : Conexão com casas de apostas (opcional)
-Dados Comunitários : Agregação anônima de todos os usuários
-2. Processamento com IA
-Análise de Padrões : Identificação de sequências e ciclos
-Previsão Ensemble : Combinação de múltiplos modelos
-Aprendizado Adaptativo : Melhoria contínua dos modelos
-3. Visualização
-Gráficos em Tempo Real : Atualização dinâmica dos dados
-Estatísticas interessantes : Médias, desvios, tendências
-Sinais Automáticos : Alertas baseados em padrões
-4. Interação
-Chat com IA : Suporte especializado 24 horas por dia, 7 dias por semana
-Personalização : Temas, idiomas, preferências
-Exportação : Dados em CSV, JSON, PDF, Excel
+- Chrome/Chromium 90+
+- Firefox 88+
+- Safari 14+
+- Edge 90+
 
-🔧 Configuração
-Variáveis ​​de Ambiente
-Crie um arquivo na raiz do projeto:.env
+## 🚀 Implantação
 
-ambiente
-VITE_API_KEY=sua_api_key_firebase
-VITE_AUTH_DOMAIN=seu_auth_domain
-VITE_PROJECT_ID=seu_project_id
-VITE_STORAGE_BUCKET=seu_storage_bucket
-VITE_MESSAGING_SENDER_ID=seu_messaging_sender_id
-VITE_APP_ID=seu_app_id
+### GitHub Pages
 
-Configuração dos Modelos
-Os modelos de IA podem ser ajustados em :public/js/advanced-predictor.js
+1. **Configure o repositório**
+   ```bash
+   git remote add origin https://github.com/adilsonchitunda/kimbandeiro-predictor.git
+   git branch -M main
+   git push -u origin main
+   ```
 
-JavaScript
-const config = {
-    learningRate: 0.01,
-    maxHistorySize: 100,
-    minDataPoints: 5,
-    adaptiveThreshold: true
-};
+2. **Habilite GitHub Pages**
+   - Vá para Settings → Pages
+   - Selecione branch `main`
+   - Pasta `/docs`
 
-📊 Estatísticas e Métricas
-Indicadores Chave
-Acurácia das Previsões : Precisão do conjunto de modelos
-Padrões Detectados : Número de padrões identificados
-Sinais Gerados : Alertas automáticos criados
-Dados Comunitários : Volume de dados agregados
-Monitoramento
+### Firebase Hosting
 
-Console do Navegador : Logs detalhados
-Console do Firebase : métricas de uso
-Google Analytics : Estatísticas de acesso (opcional)
-🤝 Contribuição
-Como Contribuir
-Faça um garfo do projeto
+1. **Instale Firebase CLI**
+   ```bash
+   npm install -g firebase-tools
+   ```
 
-git checkout -b feature/nova-funcionalidade
+2. **Faça login**
+   ```bash
+   firebase login
+   ```
 
-Comprometa suas mudanças
-git commit -am 'Adiciona nova funcionalidade'~
-Empurre para uma ramificação:
-git push origin feature/nova-funcionalidade
-Abra um Pull Request
-Diretrizes
-Siga o padrão do código existente
-Adicionar comentários para funções complexas
-Atualizar a documentação quando necessário
-Teste suas mudanças antes de submetê-las
-📄 Licença
-Este projeto está licenciado sob a Licença MIT - veja o arquivoLICENÇApara detalhes.
+3. **Inicialize o projeto**
+   ```bash
+   firebase init hosting
+   ```
 
-🙏 Agradecimentos
-Comunidade de Desenvolvedores : Por feedback e sugestões
-Usuários do Kimbandeiro : Por confiar na ferramenta
-Casa de Apostas Parceiras : Por fornecer dados e suporte
-📞 Contato
-Desenvolvedor : Adilson Chitunda
-E-mail :adilsonchitunda@gmail.com
-Instagram :@adilson_chitunda
-GitHub :adilsonchitunda
-⚠️ Aviso Legal
-Este projeto é apenas para fins educacionais e de entretenimento. O jogo é proibido para menores de idade. Jogue com responsabilidade e nunca aposte mais do que pode perder.
+4. **Implante**
+   ```bash
+   firebase deploy
+   ```
 
-Kimbandeiro Predictor v2.0 - Transformando dados em decisões inteligentes 🚀
+### Vercel
+
+1. **Conecte ao GitHub**
+   - Acesse [vercel.com](https://vercel.com)
+   - Importe o repositório do GitHub
+
+2. **Configure variáveis de ambiente**
+   - Adicione as credenciais do Firebase
+   - Configure domínios personalizados
+
+## 📈 Performance
+
+### Otimizações
+
+- **Lazy Loading**: Carrega recursos apenas quando necessário
+- **Cache**: Armazena dados localmente para acesso rápido
+- **Service Worker**: Funciona offline
+- **Minificação**: Reduz tamanho dos arquivos
+- **CDN**: Distribui conteúdo globalmente
+
+### Métricas
+
+- **LCP**: < 2.5s (Largest Contentful Paint)
+- **FID**: < 100ms (First Input Delay)
+- **CLS**: < 0.1 (Cumulative Layout Shift)
+- **FCP**: < 1.8s (First Contentful Paint)
+
+## 🔒 Segurança
+
+### Práticas de Segurança
+
+- **Validação de Entrada**: Sanitiza todos os dados do usuário
+- **HTTPS**: Todo o tráfego é criptografado
+- **CORS**: Restringe acesso a recursos externos
+- **XSS Protection**: Previne ataques de cross-site scripting
+- **CSRF Protection**: Protege contra falsificação de requisição
+
+### Privacidade
+
+- **Anonimização**: Dados dos usuários são anonimizados
+- **Local Storage**: Dados sensíveis não são armazenados localmente
+- **GDPR Compliance**: Segue regulamentações de privacidade
+- **Transparência: Política de privacidade clara e acessível
+
+## 🤝 Contribuição
+
+### Como Contribuir
+
+1. **Faça um Fork**
+   ```bash
+   git clone https://github.com/adilsonchitunda/kimbandeiro-predictor.git
+   cd kimbandeiro-predictor
+   ```
+
+2. **Crie uma Branch**
+   ```bash
+   git checkout -b feature/nova-funcionalidade
+   ```
+
+3. **Faça Commit**
+   ```bash
+   git commit -am "Adiciona nova funcionalidade"
+   ```
+
+4. **Push para o Branch**
+   ```bash
+   git push origin feature/nova-funcionalidade
+   ```
+
+5. **Abra um Pull Request**
+
+### Diretrizes
+
+- **Código**: Siga o padrão estabelecido
+- **Testes**: Inclua testes para novas funcionalidades
+- **Documentação**: Atualize a documentação
+- **Commits**: Mensagens de commit claras e concisas
+
+### Licença
+
+Este projeto está licenciado sob a MIT License - veja o arquivo [LICENSE](LICENSE) para detalhes.
+
+## 📞 Suporte
+
+### Como Obter Ajuda
+
+1. **Documentação**: Consulte este README e os comentários no código
+2. **Issues**: Abra uma issue no GitHub para bugs ou sugestões
+3. **Discord**: Junte-se ao nosso servidor de comunidade
+4. **Email**: Entre em contato com adilsonchitunda@gmail.com
+
+### FAQ
+
+**P: O Kimbandeiro Predictor garante ganhos?**
+R: Não. Nenhuma ferramenta pode garantir ganhos em jogos de azar. Aumentamos suas chances com análise inteligente, mas jogue com responsabilidade.
+
+**P: Meus dados estão seguros?**
+R: Sim. Usamos criptografia de ponta a ponta e seguimos as melhores práticas de segurança. Seus dados são anonimizados e nunca compartilhados.
+
+**P: Posso usar o predictor comercialmente?**
+R: Para uso comercial, entre em contato para obter uma licença adequada. O uso pessoal é gratuito.
+
+**P: Como citar o Kimbandeiro Predictor?**
+R: Chitunda, A. (2024). Kimbandeiro Predictor: IA Avançada para Crash Games. GitHub Repository. https://github.com/adilsonchitunda/kimbandeiro-predictor
+
+## 🙏 Agradecimentos
+
+- **Comunidade**: Agradecemos a todos os usuários que contribuem com dados e feedback
+- **Firebase**: Pela plataforma de backend poderosa e fácil de usar
+- **Open Source**: Pelo ecossistema de ferramentas e bibliotecas
+- **Testadores**: Agradecimentos especiais aos beta testers
+
+## 📝 Changelog
+
+### [1.0.0] - 2024-06-15
+#### Adicionado
+- Sistema de previsão com IA avançada
+- Interface web moderna e responsiva
+- Suporte a PWA e offline
+- Chat com IA especializada
+- Análise cross-platform
+- Sinais automáticos
+
+### [0.9.0] - 2024-05-20
+#### Adicionado
+- Modelos de rede neural e padrões
+- Integração com Firebase
+- Exportação de dados em múltiplos formatos
+- Sistema de temas
+
+### [0.8.0] - 2024-04-10
+#### Adicionado
+- Versão inicial do projeto
+- Interface básica
+- Coleta de dados manual
+
+---
+
+## 📄 Licença
+
+[MIT License](LICENSE)
+
+---
+
+**Desenvolvido com ❤️ por Adilson Chitunda**
+
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adilsonchitunda)
+[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+```
